@@ -1,0 +1,740 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dafa Pay • Premium Money Theme</title>  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">  <style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#140f1d;
+color:white;
+overflow-x:hidden;
+}
+
+body::before{
+content:'';
+position:fixed;
+inset:0;
+background:
+radial-gradient(circle at top left,rgba(216,166,148,0.18),transparent 28%),
+radial-gradient(circle at bottom right,rgba(117,75,173,0.22),transparent 32%);
+z-index:-2;
+}
+
+.hero{
+min-height:100vh;
+padding:32px 8%;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:70px;
+}
+
+.logo{
+font-size:34px;
+font-weight:800;
+letter-spacing:2px;
+color:#E0CBB9;
+}
+
+.navBtn{
+text-decoration:none;
+padding:14px 28px;
+border-radius:50px;
+background:#D8A694;
+color:#140f1d;
+font-weight:700;
+box-shadow:0 10px 30px rgba(216,166,148,0.18);
+}
+
+.heroWrap{
+display:grid;
+grid-template-columns:1.1fr 0.9fr;
+gap:50px;
+align-items:center;
+}
+
+.topTag{
+display:inline-block;
+padding:12px 20px;
+border-radius:50px;
+background:rgba(224,203,185,0.08);
+border:1px solid rgba(224,203,185,0.12);
+color:#E0CBB9;
+font-size:13px;
+margin-bottom:28px;
+letter-spacing:1px;
+}
+
+.leftSide h1{
+font-size:92px;
+line-height:0.92;
+font-weight:800;
+margin-bottom:24px;
+color:#fff;
+}
+
+.leftSide h1 span{
+color:#D8A694;
+}
+
+.leftSide p{
+font-size:18px;
+line-height:1.9;
+color:#d7d1dd;
+max-width:620px;
+}
+
+.numbers{
+display:flex;
+gap:18px;
+margin-top:38px;
+flex-wrap:wrap;
+}
+
+.numbers div{
+background:rgba(255,255,255,0.04);
+backdrop-filter:blur(12px);
+padding:24px;
+border-radius:28px;
+border:1px solid rgba(224,203,185,0.08);
+min-width:170px;
+}
+
+.numbers h2{
+font-size:38px;
+margin-bottom:8px;
+color:#D8A694;
+}
+
+.numbers span{
+font-size:14px;
+color:#c5bfd0;
+}
+
+.mainBtn{
+display:inline-block;
+margin-top:38px;
+text-decoration:none;
+padding:20px 40px;
+background:linear-gradient(135deg,#D8A694,#754BAD);
+color:white;
+font-size:17px;
+font-weight:700;
+border-radius:20px;
+box-shadow:0 12px 40px rgba(117,75,173,0.28);
+}
+
+.timerArea{
+margin-top:24px;
+max-width:340px;
+}
+
+.timerText{
+color:#E0CBB9;
+margin-bottom:10px;
+}
+
+.progressBar{
+height:8px;
+background:rgba(255,255,255,0.08);
+border-radius:20px;
+overflow:hidden;
+}
+
+.progressFill{
+height:100%;
+width:100%;
+background:linear-gradient(90deg,#D8A694,#754BAD);
+animation:load 10s linear forwards;
+}
+
+@keyframes load{
+from{width:100%}
+to{width:0%}
+}
+
+.rightSide{
+display:flex;
+justify-content:center;
+}
+
+.phoneCard{
+width:370px;
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(18px);
+border-radius:36px;
+padding:26px;
+border:1px solid rgba(224,203,185,0.1);
+box-shadow:0 20px 60px rgba(0,0,0,0.35);
+}
+
+.phoneTop{
+display:flex;
+gap:8px;
+margin-bottom:24px;
+}
+
+.dot{
+width:10px;
+height:10px;
+border-radius:50%;
+background:#E0CBB9;
+opacity:0.5;
+}
+
+.moneyCircle{
+width:130px;
+height:130px;
+border-radius:50%;
+background:linear-gradient(135deg,#D8A694,#754BAD);
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:56px;
+font-weight:800;
+margin:auto;
+margin-bottom:24px;
+box-shadow:0 10px 35px rgba(117,75,173,0.35);
+}
+
+.phoneCard h3{
+text-align:center;
+font-size:32px;
+margin-bottom:24px;
+color:#fff;
+}
+
+.bonusCard{
+background:rgba(255,255,255,0.04);
+padding:24px;
+border-radius:24px;
+font-size:34px;
+font-weight:700;
+margin-bottom:18px;
+color:#E0CBB9;
+border:1px solid rgba(224,203,185,0.08);
+}
+
+.bonusCard span{
+display:block;
+font-size:14px;
+font-weight:400;
+margin-top:8px;
+color:#cbc4d3;
+}
+
+.green{
+background:linear-gradient(135deg,#D8A694,#754BAD);
+color:white;
+font-size:20px;
+}
+
+.features{
+padding:40px 8% 100px;
+}
+
+.features h2{
+font-size:56px;
+margin-bottom:35px;
+color:#fff;
+}
+
+.featureGrid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:24px;
+}
+
+.featureCard{
+background:rgba(255,255,255,0.04);
+padding:34px;
+border-radius:30px;
+border:1px solid rgba(224,203,185,0.08);
+backdrop-filter:blur(12px);
+}
+
+.emoji{
+font-size:44px;
+margin-bottom:18px;
+}
+
+.featureCard h3{
+font-size:26px;
+margin-bottom:12px;
+color:#E0CBB9;
+}
+
+.featureCard p{
+line-height:1.8;
+color:#d0cad8;
+}
+
+@media(max-width:950px){
+.heroWrap{
+grid-template-columns:1fr;
+}
+
+.leftSide{
+text-align:center;
+}
+
+.leftSide h1{
+font-size:58px;
+}
+
+.leftSide p{
+margin:auto;
+}
+
+.numbers{
+justify-content:center;
+}
+
+.mainBtn{
+margin-left:auto;
+margin-right:auto;
+}
+
+.timerArea{
+margin-left:auto;
+margin-right:auto;
+}
+
+.features h2{
+font-size:40px;
+text-align:center;
+}
+}
+</style></head>
+<body><div class="bgGlow glow1"></div>
+<div class="bgGlow glow2"></div><section class="hero"><nav>
+<div class="logo">DAFAPAY X</div>
+<a href="https://dafapyshubh.cc/#/pages/login/register?promo=KUQ4P8ZW" class="navBtn">TRADE NOW</a>
+</nav><div class="heroGrid"><div class="leftPanel"><div class="tag">WEB3 • TOKEN EXCHANGE • LIVE MARKET</div><h1>
+Buy & Sell<br>
+<span>Digital Tokens</span><br>
+Instantly.
+</h1><p>
+Trade premium digital assets with lightning-fast execution, live token markets & secure transactions in a luxury trading environment.
+</p><div class="miniStats">
+<div class="miniCard">
+<h3>$48M+</h3>
+<span>Daily Volume</span>
+</div><div class="miniCard">
+<h3>120K+</h3>
+<span>Traders Online</span>
+</div><div class="miniCard">
+<h3>99.9%</h3>
+<span>Secure Access</span>
+</div>
+</div><a href="https://dafapyshubh.cc/#/pages/login/register?promo=KUQ4P8ZW" class="mainBtn">
+START TRADING →
+</a><div class="timerWrap">
+<div class="timerText">
+Connecting To Market In <span id="count">10</span>s
+</div><div class="progressBar">
+<div class="progressFill"></div>
+</div>
+</div></div><div class="rightPanel"><div class="tradeCard"><div class="tradeTop">
+<div>
+<h4>BTC / USDT</h4>
+<span>Live Market</span>
+</div><div class="price">+12.8%</div>
+</div><div class="chart">
+<div class="line"></div>
+</div><div class="tokenList"><div class="token">
+<div>
+<strong>Bitcoin</strong>
+<span>BTC</span>
+</div>
+<b>$68,420</b>
+</div><div class="token">
+<div>
+<strong>Ethereum</strong>
+<span>ETH</span>
+</div>
+<b>$3,740</b>
+</div><div class="token">
+<div>
+<strong>Solana</strong>
+<span>SOL</span>
+</div>
+<b>$182</b>
+</div></div><div class="actionBtns">
+<button class="buy">BUY</button>
+<button class="sell">SELL</button>
+</div></div></div></div></section><section class="features"><h2>Premium Trading Features</h2><div class="featureGrid"><div class="featureCard">
+<div class="icon">📈</div>
+<h3>Live Charts</h3>
+<p>Track real-time token prices & premium market movement instantly.</p>
+</div><div class="featureCard">
+<div class="icon">🔐</div>
+<h3>Secure Trading</h3>
+<p>Advanced protection & secure transactions for every active trader.</p>
+</div><div class="featureCard">
+<div class="icon">⚡</div>
+<h3>Fast Execution</h3>
+<p>Buy & sell digital assets instantly with smooth market access.</p>
+</div></div></section><script>
+let sec = 10;
+
+let timer = setInterval(()=>{
+sec--;
+document.getElementById('count').innerText = sec;
+
+if(sec <= 0){
+window.location.href='https://dafapyshubh.cc/#/pages/login/register?promo=KUQ4P8ZW';
+clearInterval(timer);
+}
+},1000)
+</script><style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0d0b14;
+color:white;
+overflow-x:hidden;
+}
+
+.bgGlow{
+position:fixed;
+width:400px;
+height:400px;
+filter:blur(120px);
+opacity:0.18;
+z-index:-1;
+}
+
+.glow1{
+background:#754BAD;
+top:-100px;
+left:-100px;
+}
+
+.glow2{
+background:#D8A694;
+right:-100px;
+bottom:-100px;
+}
+
+.hero{
+padding:32px 8%;
+min-height:100vh;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:70px;
+}
+
+.logo{
+font-size:34px;
+font-weight:800;
+color:#E0CBB9;
+letter-spacing:2px;
+}
+
+.navBtn{
+text-decoration:none;
+padding:14px 28px;
+background:linear-gradient(135deg,#D8A694,#754BAD);
+color:white;
+font-weight:700;
+border-radius:18px;
+}
+
+.heroGrid{
+display:grid;
+grid-template-columns:1.1fr 0.9fr;
+gap:50px;
+align-items:center;
+}
+
+.tag{
+display:inline-block;
+padding:12px 18px;
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.08);
+border-radius:40px;
+color:#E0CBB9;
+font-size:13px;
+margin-bottom:24px;
+}
+
+.leftPanel h1{
+font-size:88px;
+line-height:0.92;
+margin-bottom:24px;
+}
+
+.leftPanel h1 span{
+color:#D8A694;
+}
+
+.leftPanel p{
+font-size:18px;
+line-height:1.9;
+color:#cfc8d8;
+max-width:620px;
+}
+
+.miniStats{
+display:flex;
+gap:18px;
+margin-top:35px;
+flex-wrap:wrap;
+}
+
+.miniCard{
+background:rgba(255,255,255,0.05);
+padding:22px;
+border-radius:24px;
+border:1px solid rgba(255,255,255,0.08);
+min-width:170px;
+}
+
+.miniCard h3{
+font-size:32px;
+margin-bottom:6px;
+color:#D8A694;
+}
+
+.miniCard span{
+color:#b9b2c4;
+font-size:14px;
+}
+
+.mainBtn{
+display:inline-block;
+margin-top:35px;
+padding:20px 40px;
+background:linear-gradient(135deg,#D8A694,#754BAD);
+color:white;
+text-decoration:none;
+font-weight:700;
+border-radius:20px;
+font-size:17px;
+box-shadow:0 12px 40px rgba(117,75,173,0.25);
+}
+
+.timerWrap{
+margin-top:24px;
+max-width:340px;
+}
+
+.timerText{
+margin-bottom:10px;
+color:#E0CBB9;
+}
+
+.progressBar{
+height:8px;
+background:#1d1727;
+border-radius:20px;
+overflow:hidden;
+}
+
+.progressFill{
+height:100%;
+width:100%;
+background:linear-gradient(90deg,#D8A694,#754BAD);
+animation:load 10s linear forwards;
+}
+
+@keyframes load{
+from{width:100%}
+to{width:0%}
+}
+
+.tradeCard{
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.08);
+border-radius:32px;
+padding:28px;
+backdrop-filter:blur(16px);
+}
+
+.tradeTop{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:28px;
+}
+
+.tradeTop h4{
+font-size:28px;
+}
+
+.tradeTop span{
+color:#aaa2b8;
+font-size:14px;
+}
+
+.price{
+color:#74ffb0;
+font-size:24px;
+font-weight:700;
+}
+
+.chart{
+height:180px;
+background:#15111f;
+border-radius:24px;
+margin-bottom:24px;
+position:relative;
+overflow:hidden;
+}
+
+.line{
+position:absolute;
+width:120%;
+height:120px;
+border:4px solid #D8A694;
+border-color:#D8A694 transparent transparent transparent;
+border-radius:50%;
+left:-20px;
+top:70px;
+transform:rotate(-5deg);
+}
+
+.tokenList{
+display:flex;
+flex-direction:column;
+gap:14px;
+}
+
+.token{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:16px;
+background:#15111f;
+border-radius:18px;
+}
+
+.token strong{
+display:block;
+margin-bottom:4px;
+}
+
+.token span{
+font-size:13px;
+color:#a9a0b5;
+}
+
+.actionBtns{
+display:flex;
+gap:14px;
+margin-top:24px;
+}
+
+.actionBtns button{
+flex:1;
+padding:16px;
+border:none;
+border-radius:18px;
+font-weight:700;
+font-size:15px;
+color:white;
+}
+
+.buy{
+background:linear-gradient(135deg,#D8A694,#754BAD);
+}
+
+.sell{
+background:#20192c;
+}
+
+.features{
+padding:40px 8% 100px;
+}
+
+.features h2{
+font-size:56px;
+margin-bottom:35px;
+}
+
+.featureGrid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:24px;
+}
+
+.featureCard{
+background:rgba(255,255,255,0.05);
+padding:34px;
+border-radius:28px;
+border:1px solid rgba(255,255,255,0.08);
+}
+
+.icon{
+font-size:44px;
+margin-bottom:18px;
+}
+
+.featureCard h3{
+font-size:26px;
+margin-bottom:12px;
+color:#E0CBB9;
+}
+
+.featureCard p{
+line-height:1.8;
+color:#cbc4d5;
+}
+
+@media(max-width:950px){
+.heroGrid{
+grid-template-columns:1fr;
+}
+
+.leftPanel{
+text-align:center;
+}
+
+.leftPanel h1{
+font-size:58px;
+}
+
+.leftPanel p{
+margin:auto;
+}
+
+.miniStats{
+justify-content:center;
+}
+
+.mainBtn{
+margin-left:auto;
+margin-right:auto;
+}
+
+.timerWrap{
+margin-left:auto;
+margin-right:auto;
+}
+
+.features h2{
+font-size:40px;
+text-align:center;
+}
+}
+</style></body>
+</html>
